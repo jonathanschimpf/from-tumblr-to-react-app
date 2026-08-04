@@ -60,6 +60,7 @@
   flex-wrap: nowrap;
   margin-top: 6.5em;
   margin-bottom: 7.5em;
+  color: #000;
   position: relative;
   /* ESTABLISH STACKING CONTEXT */
   z-index: 2;
@@ -68,9 +69,12 @@
 
 /* BUTTON HANDLES CLICKS; KEEPS A11Y + RELIABILITY */
 .general-navigation-icon-btn {
+  -webkit-appearance: none;
+  appearance: none;
   background: none;
   border: 0;
   padding: 0;
+  color: inherit;
   cursor: pointer;
   line-height: 0;
   /* TIGHT WRAP AROUND ICON */
