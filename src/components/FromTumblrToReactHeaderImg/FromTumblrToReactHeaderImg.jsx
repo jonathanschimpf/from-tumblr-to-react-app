@@ -9,7 +9,7 @@ function FromTumblrToReactHeaderImg() {
         rel="noreferrer"
       >
         <img
-          src="/images/tumblr-to-react/tumblr-to-react_2010-NOW.png"
+          src="/images/tumblr-to-react-vite/tumblr-to-react_2010-NOW.png"
           alt="Tumblr to React migration timeline"
           className="FromTumblrToReactHeaderImg"
         />
