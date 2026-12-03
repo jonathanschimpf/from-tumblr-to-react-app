@@ -2,3 +2,8 @@
 [build]
   command = "npm run build"
   publish = "dist"
+
+[[redirects]]
+  from = "/noice"
+  to = "https://noicemagazine.com/photographer/jonathan-schimpf"
+  status = 302
