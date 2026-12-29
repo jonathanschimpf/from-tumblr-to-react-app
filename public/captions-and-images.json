@@ -1,5 +1,89 @@
 [
   {
+    "image": "images/images-subdirectory_7/composition_1-frederick-motel.jpg",
+    "caption": "(Composition) Frederick Motel"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_2-a-black-blank.jpg",
+    "caption": "(Composition) Black Blank"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_3-berks-county-abandoned-pizza-hut-blank.jpg",
+    "caption": "(Composition) Berks County Abandoned Pizza Hut Blank"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_4-beat-baytown-blank.jpg",
+    "caption": "(Composition) Beat Baytown Blank"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_5-tamaqua-triple-yellow-blanks-with-a-rusty-arrow.jpg",
+    "caption": "(Composition) Tamaqua Triple Yellow Blanks with a Rusty Arrow"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_6-silo-on-brockton-mountain-drive-1011.jpg",
+    "caption": "(Composition) Single Silo on Brockton Mountain Drive"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_7-a-type-three-barricade-and-an-orange-traffic-cone.jpg",
+    "caption": "(Composition) Type Three Barricade and an Orange Traffic Cone"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_8-allentown-west-end-satellite-dish.jpg",
+    "caption": "(Composition) West End Allentown Satellite Dish"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_9-powerline-lasso.jpg",
+    "caption": "(Composition) Powerline Lasso"
+  },
+  {
+    "image": "images/images-subdirectory_7/composition_10-hometown-green-wooden-hoop.jpg",
+    "caption": "(Composition) Hometown Green Wooden Hoop"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_1_blank-rubble+a-rectangle.jpg",
+    "caption": "(Strange Observations) Blank Rectangle and Rubble"
+  },
+  {
+    "image": "images/images-subdirecto//ry_7/so_2_strange-observations_windscreen-smiley.jpg",
+    "caption": "(Strange Observations) Windscreen Smiley"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_3_strange-observations_next-door-neighbors.jpg",
+    "caption": "(Strange Observations) Next Door Neighbors"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_4_strange-obsevations_algiers-ferry-detail.jpg",
+    "caption": "(Strange Observations) Algiers Ferry Detail"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_5_strange-observations_rainbow-through-a-fence-windscreen.jpg",
+    "caption": "(Strange Observations) Rainbow Through a Fence Windscreen"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_6_blank1_6_3617-broken-in-berks-on-61.jpg",
+    "caption": "(Strange Observations) Broken In Berks on 61"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_7_blue_closed-for-storm.jpg",
+    "caption": "(Strange Observations) Closed for Storm (Blue)"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_8_stray-cat_leaping.from.a.buick.bumper.jpg",
+    "caption": "(Strange Observations) Stray Cat Leaping From a Buick Bumper"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_9_strange-observations_nissan-palm-trees-plate.jpg",
+    "caption": "(Strange Observations) Nissan Palm Trees Plate"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_10_strange-observations_found-ombre-at-newmans-ledge.jpg",
+    "caption": "(Strange Observations) Found Ombré at Newman's Ledge"
+  },
+  {
+    "image": "images/images-subdirectory_7/so_11-blue_walmart-burning.jpg",
+    "caption": "(Strange Observations) Walmart Burning (Blue)"
+  },
+  {
     "image": "images/images-subdirectory_7/tx3-1-the-worlds-tallest-cowboy-boots.jpg",
     "caption": "(TX³) The World's Tallest Cowboy Boots"
   },
